@@ -1,0 +1,33 @@
+Author : Dmytro Shytyi , date 20:12:2026
+
+uklean
+Copyright 2026 Dmytro Shytyi
+
+Le code original et la documentation originale de uklean sont distribués
+sous la licence Apache, version 2.0. Le texte de référence figure dans LICENSE.
+
+Les dépôts tiers et leurs données conservent leurs licences respectives.
+Les données VESUM sont attribuées à Andriy Rysin, Vasyl Starko et l'équipe
+BrUK. Elles sont soumises à la licence CC BY-NC-SA 4.0.
+https://github.com/brown-uk/dict_uk
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Cette présentation ne distribue ni le moteur de l’atelier ni les données VESUM.
+
+Les énoncés du cahier proviennent du jeu GSM8K ukrainien publié par
+INSAIT, sous licence Apache 2.0, à la révision indiquée ci-dessous.
+https://huggingface.co/datasets/INSAIT-Institute/gsm8k_ukr/tree/bb184cdb7b0d7abc91f544bd37a16cc193327a04
+Source de GSM8K en anglais https://github.com/openai/grade-school-math
+Le cahier reprend la colonne des questions dans son ordre initial.
+uklean ajoute la numérotation, les formules, les explications et les
+hypothèses signalées. Les corrigés de référence restent hors du dépôt.
+
+La page Diagnostic.html identifie 48 adaptations de ces énoncés par uklean. Les textes
+initiaux sont conservés dans le cahier. Deux adaptations reprennent
+des données présentes uniquement dans les solutions publiées.
+
+Adaptation pour la présentation publique de uklean
+Les exemples de l’atelier sont des résultats obtenus avec le moteur privé.
+Le poème montre les extraits Lean associés aux vers. Les modules complets
+restent dans le dépôt privé. Les fiches de diagnostic permettent de copier
+un énoncé. La version publique ne contient aucun interpréteur de texte.
