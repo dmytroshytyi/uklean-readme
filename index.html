@@ -1,0 +1,201 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="author" content="Dmytro Shytyi"><title>uklean · Dmytro Shytyi</title><style>*{box-sizing:border-box}body{max-width:54rem;margin:0 auto;padding:1.75rem clamp(1rem,4vw,2.4rem) 4rem;color:#151515;background:white;font:1rem/1.6 system-ui,sans-serif;overflow-wrap:anywhere}h1{font-size:clamp(2.5rem,7vw,4rem);line-height:1;margin:0;letter-spacing:-.05em}h2{font-size:2rem;margin:1.2em 0 .45em;border-bottom:1px solid;padding-bottom:.3em;letter-spacing:-.025em}h3{margin:1.8em 0 .5em;font-size:1.3rem}img{display:block;width:100%;height:auto;margin:1rem auto}summary,a{cursor:pointer;color:inherit;text-underline-offset:.2em}a:focus-visible,summary:focus-visible{outline:2px solid;outline-offset:3px}p,li{margin:.75rem 0}a:hover{text-decoration-thickness:2px}blockquote{font:1.28rem/1.45 Georgia,serif;border-left:3px solid;margin:1.25rem 0;padding:.1rem 1rem}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:.6rem;border-bottom:1px solid #bbb;vertical-align:top}hr{border:none;border-top:1px solid;margin:2.4rem 0}li{padding-left:.2rem}ul,ol{padding-left:1.4rem}details{margin:1rem 0;border:1px solid;padding:.75rem}h1+p a{display:inline-block}p:has(a strong){padding:.55rem 0;border-block:1px solid #bbb;line-height:2}p:has(a strong) a{display:inline-block}code{font:1em monospace} @media(max-width:520px){td,th{font-size:.89rem;padding:.4rem .23rem}table{table-layout:fixed}p:has(a strong){font-size:.95rem}}</style></head><body><main><section lang="fr"><h1 id="uklean">uklean</h1>
+<p><a href="#%D1%83%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0">Українська</a> · <a href="#fran%C3%A7ais">Français</a> · <a href="#english">English</a></p>
+<h2 id="français">Français</h2>
+<p>uklean transforme un énoncé ukrainien en un modèle que Lean 4 peut vérifier. Le compilateur C17 s’appuie sur le dictionnaire VESUM pour identifier les mots et leurs formes. Il détermine ensuite les relations entre les personnes, les objets et les quantités.</p>
+<p><a href="https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean"><strong>Se connecter à GitHub</strong></a> · <a href="https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean%2Finvitations"><strong>Accepter une invitation</strong></a> · <a href="https://github.com/dmytroshytyi/uklean">Ouvrir le dépôt privé</a> · <a href="#accès-au-projet">Accès au projet</a></p>
+<h3 id="larithmétique-du-soir">L’arithmétique du soir</h3>
+<p><a href="ArithmetiqueDuSoir.html#fr"><img src="Soir.fr.svg" alt="L’arithmétique du soir. Les fenêtres s’allument par groupes de nombres impairs. Les vers et les formules Lean 4 défilent ensemble." /></a></p>
+<p><a href="ArithmetiqueDuSoir.html#fr">Lire le poème strophe par strophe et voir les formules Lean 4</a></p>
+<p>Une fenêtre s’allume, puis trois de plus, puis cinq, puis sept. Au dixième groupe, les dix rangées de dix fenêtres sont éclairées. Le dernier vers dit pourtant « Une seule ». Les cent fenêtres restent allumées. Le regard en choisit une.</p>
+<p>uklean reconstitue le décompte à partir de neuf vers. Les images du soir et de la lumière sont annotées à la main. Le trait doré associe chaque vers à sa formule.</p>
+<h3 id="exemples-de-latelier">Exemples de l’atelier</h3>
+<p>Au départ, Olena possède 12 pommes. Les deux phrases suivantes ont presque les mêmes mots. Les terminaisons permettent de savoir qui donne et qui reçoit.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Phrase saisie</th>
+<th>Lecture</th>
+<th style="text-align: right;">Pommes d’Olena</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Олена</strong> віддала <strong>Оксані</strong> 5 яблук.</td>
+<td>Olena donne cinq pommes à Oksana.</td>
+<td style="text-align: right;">12 − 5 = <strong>7</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Олені</strong> віддала <strong>Оксана</strong> 5 яблук.</td>
+<td>Oksana donne cinq pommes à Olena.</td>
+<td style="text-align: right;">12 + 5 = <strong>17</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Скільки можна разів стрибнути за хвилину якщо 1 стрибок займає 15 секунд?</p>
+</blockquote>
+<p>Combien de sauts de 15 secondes peut-on faire en une minute ? <strong>Quatre</strong> occupent les 60 secondes disponibles. Un cinquième demanderait 75 secondes au total. Le modèle vérifie les deux bornes.</p>
+<p>Un bloc commençant par <code>Відношення.</code> permet aussi de définir ses propres relations. Si A mène à B et B à C, une règle de transitivité explicite permet de déduire que A mène à C. L’atelier peut comparer plusieurs hypothèses et montrer ce qui change lorsqu’on retire un fait.</p>
+<p><a href="https://github.com/dmytroshytyi/uklean/blob/main/docs/atelier.md">Guide de l’atelier interactif pour les comptes autorisés</a></p>
+<h3 id="les-1-319-exercices">Les 1 319 exercices</h3>
+<p><a href="Diagnostic.html">Explorer les 786 fiches de diagnostic</a> · <a href="Diagnostic.html#guidage">Voir les 26 décisions</a> · <a href="Diagnostic.html#restant">Examiner les 16 écarts</a></p>
+<p>Les fiches reprennent les 786 exercices que la première version ne résolvait pas. Les résultats ci-dessous portent sur les 1 319 énoncés initiaux.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Conditions de lecture</th>
+<th style="text-align: right;">Réponses numériques conformes au corrigé</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lecture autonome</td>
+<td style="text-align: right;"><strong>1 271</strong></td>
+</tr>
+<tr class="even">
+<td>Avec 26 décisions explicites</td>
+<td style="text-align: right;">1 297</td>
+</tr>
+<tr class="odd">
+<td>Avec 32 hypothèses scolaires au total</td>
+<td style="text-align: right;">1 303</td>
+</tr>
+</tbody>
+</table>
+<p>Les 16 derniers accords nécessitent de modifier 14 prémisses et de reprendre deux données du corrigé. Une <a href="Diagnostic.html#revision">édition distincte</a> adapte 48 énoncés et atteint 1 319 accords. Ces adaptations sont exclues du score autonome sur les textes initiaux.</p>
+<h3 id="de-la-phrase-à-la-preuve">De la phrase à la preuve</h3>
+<p>En mode trilingue, l’ukrainien sert de référence. Lean 4 compare séparément les hypothèses et la conclusion des versions française et anglaise à l’original. Si les quatre équivalences sont établies, il vérifie la règle ukrainienne. Une ambiguïté persistante, une divergence ou l’absence de valeurs satisfaisant les hypothèses peut interrompre la compilation.</p>
+<details>
+<summary>Voir le schéma de l’architecture</summary>
+
+<p><img src="Architecture.fr.svg" alt="Du texte ukrainien à la preuve Lean 4" /></p>
+</details>
+
+<p>La preuve porte sur le modèle obtenu. Il reste à vérifier que ce modèle exprime bien le sens de la phrase.</p>
+<h3 id="accès-au-projet">Accès au projet</h3>
+<ol type="1">
+<li><strong>Authentification.</strong> <a href="https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean">Se connecter à GitHub</a> avec le compte qui a reçu l’invitation.</li>
+<li><strong>Autorisation.</strong> <a href="https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean%2Finvitations">Accepter l’invitation à uklean</a> ou suivre le lien du courriel reçu, puis <a href="https://github.com/dmytroshytyi/uklean">vérifier l’accès au dépôt privé</a>. Si l’accès est déjà accordé, ouvrir directement le dépôt.</li>
+<li><strong>Téléchargement.</strong> Dans le dépôt privé, utiliser <code>Code</code> pour Git ou ZIP et <a href="https://github.com/dmytroshytyi/uklean/releases">Releases</a> pour le binaire Linux x86-64.</li>
+</ol>
+<p>Sans accès préalable, demandez une invitation au propriétaire du dépôt. Le lien d’invitation est réservé au compte invité. GitHub peut afficher une erreur 404 pour les autres comptes. L’inscription automatique est encore fermée. Ne publiez aucune donnée personnelle dans les tickets. Les exemples ci-dessus sont publics. L’atelier interactif, le code source et les versions Linux nécessitent une autorisation.</p>
+<hr />
+</section><section lang="uk"><h2 id="українська">Українська</h2>
+<p>uklean перетворює український текст на модель, властивості якої перевіряє Lean 4. Компілятор мовою C17 використовує ВЕСУМ для розпізнавання слів та їхніх форм і встановлює зв’язки між людьми, предметами й кількостями.</p>
+<p><a href="https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean"><strong>Увійти в GitHub</strong></a> · <a href="https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean%2Finvitations"><strong>Прийняти запрошення</strong></a> · <a href="https://github.com/dmytroshytyi/uklean">Відкрити приватний репозиторій</a> · <a href="#доступ-до-проєкту">Як отримати доступ</a></p>
+<h3 id="арифметика-вечора">Арифметика вечора</h3>
+<p><a href="ArithmetiqueDuSoir.html#uk"><img src="Soir.uk.svg" alt="Засвічується одне вікно, потім ще три, п’ять, сім. Поряд із віршем з’являються відповідні формули Lean 4." /></a></p>
+<p><a href="ArithmetiqueDuSoir.html#uk">Читати вірш строфа за строфою й переглянути формули Lean 4</a></p>
+<p>Засвічується одне вікно, потім ще три, п’ять, сім. Після десятої групи світяться всі сто вікон. Чому ж в останньому рядку «Одне»? Тепер погляд вирізняє одне вікно серед ста.</p>
+<p>uklean відтворює лічбу за дев’ятьма рядками вірша. Образи вечора й світла описано вручну. Золота риска показує, якому рядку відповідає формула.</p>
+<h3 id="приклади-роботи-майстерні">Приклади роботи майстерні</h3>
+<p>Спочатку в Олени було 12 яблук. Закінчення імен показують, хто передає яблука, а хто отримує.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Введене речення</th>
+<th>Що відбулося</th>
+<th style="text-align: right;">Яблук в Олени</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Олена</strong> віддала <strong>Оксані</strong> 5 яблук.</td>
+<td>Олена віддала п’ять яблук.</td>
+<td style="text-align: right;">12 − 5 = <strong>7</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Олені</strong> віддала <strong>Оксана</strong> 5 яблук.</td>
+<td>Олена отримала п’ять яблук.</td>
+<td style="text-align: right;">12 + 5 = <strong>17</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Скільки можна разів стрибнути за хвилину якщо 1 стрибок займає 15 секунд?</p>
+</blockquote>
+<p><strong>Чотири рази.</strong> Чотири стрибки тривають 60 секунд, а п’ять потребують 75 секунд. Модель перевіряє обидві межі.</p>
+<p>У блоці <code>Відношення.</code> можна задавати власні правила. Якщо A веде до B, а B веде до C, то за явно вказаним правилом транзитивності A веде до C. Майстерня порівнює припущення та показує, як зміниться відповідь після вилучення окремого факту.</p>
+<p><a href="https://github.com/dmytroshytyi/uklean/blob/main/docs/atelier.md">Посібник інтерактивної майстерні для користувачів із доступом</a></p>
+<h3 id="перевірка-1-319-задач">Перевірка 1 319 задач</h3>
+<p><a href="Diagnostic.html">Переглянути 786 карток французькою</a> · <a href="Diagnostic.html#guidage">26 рішень користувача</a> · <a href="Diagnostic.html#restant">16 розбіжностей</a></p>
+<p>Картки охоплюють 786 задач, які не розв’язувала початкова версія. Серед 1 319 оригінальних умов рушій самостійно отримує <strong>1 271</strong> числовий збіг із відповідями. З 26 явними рішеннями він отримує 1 297 збігів, а з 32 шкільними припущеннями загалом — 1 303.</p>
+<p>Для решти 16 потрібні зміни 14 передумов і два числа з розв’язків. В <a href="Diagnostic.html#revision">окремій редакції</a> змінено 48 умов. У ній збігаються всі 1 319 відповідей. Цей результат обліковують окремо від початкових текстів.</p>
+<h3 id="від-речення-до-доведення">Від речення до доведення</h3>
+<p>У тримовному режимі український текст є основним. Lean 4 окремо порівнює передумови та висновки французького й англійського перекладів з оригіналом. Після чотирьох перевірок еквівалентності він перевіряє українське правило. Якщо неоднозначність зберігається, переклади суперечать оригіналу або немає значень, які задовольняють передумови, компіляція може зупинитися.</p>
+<details>
+<summary>Переглянути схему архітектури</summary>
+
+<p><img src="Architecture.uk.svg" alt="Від українського тексту до доведення в Lean 4" /></p>
+</details>
+
+<p>Доведення стосується побудованої моделі. Окремо слід перевірити, чи точно вона передає зміст речення.</p>
+<h3 id="доступ-до-проєкту">Доступ до проєкту</h3>
+<ol type="1">
+<li><strong>Автентифікація.</strong> <a href="https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean">Увійдіть у GitHub</a> під обліковим записом, якому надіслали запрошення.</li>
+<li><strong>Авторизація.</strong> <a href="https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean%2Finvitations">Прийміть запрошення до uklean</a> або скористайтеся посиланням у листі, а потім <a href="https://github.com/dmytroshytyi/uklean">перевірте доступ до приватного репозиторію</a>. Якщо дозвіл уже є, одразу відкрийте репозиторій.</li>
+<li><strong>Завантаження.</strong> У приватному репозиторії виберіть <code>Code</code> для Git або ZIP чи <a href="https://github.com/dmytroshytyi/uklean/releases">Releases</a> для готової програми Linux x86-64.</li>
+</ol>
+<p>Якщо доступу ще немає, попросіть власника репозиторію надіслати запрошення. Посилання на запрошення діє лише для запрошеного облікового запису. Для інших GitHub може показати помилку 404. Самостійну реєстрацію ще не відкрито. Не публікуйте особисті дані в обговореннях. Приклади вище доступні всім. Інтерактивна майстерня, вихідний код і версії Linux потребують дозволу.</p>
+<hr />
+</section><section lang="en"><h2 id="english">English</h2>
+<p>uklean turns a Ukrainian statement into a model whose properties Lean 4 can check. The C17 compiler uses the VESUM dictionary to identify words and their forms, then determines the relationships between people, objects and quantities.</p>
+<p><a href="https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean"><strong>Sign in to GitHub</strong></a> · <a href="https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean%2Finvitations"><strong>Accept an invitation</strong></a> · <a href="https://github.com/dmytroshytyi/uklean">Open the private repository</a> · <a href="#project-access">How to get access</a></p>
+<h3 id="the-arithmetic-of-dusk">The Arithmetic of Dusk</h3>
+<p><a href="ArithmetiqueDuSoir.html#en"><img src="Soir.en.svg" alt="Windows light up in groups of one, three, five and seven. Each stanza appears alongside its Lean 4 expressions." /></a></p>
+<p><a href="ArithmetiqueDuSoir.html#en">Read the poem one stanza at a time and explore the Lean 4 expressions</a></p>
+<p>One window lights up, then three more, then five more, then seven. After ten groups, all hundred windows are lit. Why does the last line say “One”? The observer has picked out a single window.</p>
+<p>uklean reconstructs the count from nine lines of verse. The images of evening and light are annotated by hand. A gold line marks the verse that matches each expression.</p>
+<h3 id="workshop-examples">Workshop examples</h3>
+<p>Olena starts with 12 apples. The endings of the names tell us who gives the apples and who receives them.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Input sentence</th>
+<th>Interpretation</th>
+<th style="text-align: right;">Olena’s apples</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Олена</strong> віддала <strong>Оксані</strong> 5 яблук.</td>
+<td>Olena gives Oksana five apples.</td>
+<td style="text-align: right;">12 − 5 = <strong>7</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Олені</strong> віддала <strong>Оксана</strong> 5 яблук.</td>
+<td>Oksana gives Olena five apples.</td>
+<td style="text-align: right;">12 + 5 = <strong>17</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Скільки можна разів стрибнути за хвилину якщо 1 стрибок займає 15 секунд?</p>
+</blockquote>
+<p>How many 15-second jumps fit into a minute? <strong>Four</strong> take exactly 60 seconds. Five would take 75 seconds. The model checks both bounds.</p>
+<p>A block starting with <code>Відношення.</code> lets you define relations. If A leads to B and B leads to C, an explicit transitivity rule lets the engine infer that A leads to C. The workshop can compare assumptions and show how removing a fact changes the answer.</p>
+<p><a href="https://github.com/dmytroshytyi/uklean/blob/main/docs/atelier.md">Open the interactive workshop guide with an authorised account</a></p>
+<h3 id="the-1319-exercises">The 1,319 exercises</h3>
+<p><a href="Diagnostic.html">Explore 786 diagnostic records in French</a> · <a href="Diagnostic.html#guidage">Review 26 decisions</a> · <a href="Diagnostic.html#restant">Inspect 16 discrepancies</a></p>
+<p>The records cover the 786 exercises the first version could not solve. Across the 1,319 original statements, the engine independently matches <strong>1,271</strong> numerical answers. The count reaches 1,297 with 26 explicit decisions and 1,303 with 32 school conventions in total.</p>
+<p>Matching the remaining 16 answers requires changing 14 premises and supplying two values from the solutions. A <a href="Diagnostic.html#revision">separate edition</a> revises 48 statements and matches all 1,319 answers. This result is reported separately from the original benchmark.</p>
+<h3 id="from-sentence-to-proof">From sentence to proof</h3>
+<p>In trilingual mode, the Ukrainian statement is the reference. Lean 4 checks the premises and conclusion of each French and English translation separately against the original. Once all four equivalences hold, it checks the Ukrainian rule. Persistent ambiguity, disagreement or a lack of values satisfying the premises can stop compilation.</p>
+<details>
+<summary>View the architecture diagram</summary>
+
+<p><img src="Architecture.en.svg" alt="From Ukrainian text to a Lean 4 proof" /></p>
+</details>
+
+<p>The proof applies to the model. A separate check is needed to ensure that the model captures what the sentence means.</p>
+<h3 id="project-access">Project access</h3>
+<ol type="1">
+<li><strong>Authentication.</strong> <a href="https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean">Sign in to GitHub</a> with the account that received the invitation.</li>
+<li><strong>Authorisation.</strong> <a href="https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean%2Finvitations">Accept your invitation to uklean</a> or follow the link in your invitation email, then <a href="https://github.com/dmytroshytyi/uklean">check access to the private repository</a>. If you already have permission, open the repository directly.</li>
+<li><strong>Downloads.</strong> In the private repository, use <code>Code</code> for Git or ZIP and <a href="https://github.com/dmytroshytyi/uklean/releases">Releases</a> for the Linux x86-64 binary.</li>
+</ol>
+<p>If you do not have access, ask the repository owner for an invitation. The invitation link works only for the invited account. Other accounts may see a GitHub 404 page. Self-registration is not yet available. Keep personal information out of public issues. These examples are public. The interactive workshop, source code and Linux binaries require permission.</p>
+<hr />
+<p><a href="LICENSE">Apache 2.0</a> · <a href="NOTICE">Attributions</a> · <a href="https://huggingface.co/datasets/INSAIT-Institute/gsm8k_ukr">GSM8K ukrainien · INSAIT</a></p>
+<p><strong>Auteur · Автор · Author — <a href="https://github.com/dmytroshytyi">Dmytro Shytyi</a></strong></p>
+</section></main></body></html>
