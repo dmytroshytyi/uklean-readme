@@ -5,7 +5,7 @@
 
 uklean transforme un énoncé ukrainien en un modèle que Lean 4 peut vérifier. Le compilateur C17 s’appuie sur le dictionnaire VESUM pour identifier les mots et leurs formes. Il détermine ensuite les relations entre les personnes, les objets et les quantités.
 
-[**Se connecter à GitHub**](https://github.com/login?return_to=%2Fuklean%2Fuklean) · [**Accepter une invitation**](https://github.com/login?return_to=%2Fuklean%2Fuklean%2Finvitations) · [Ouvrir le dépôt privé](https://github.com/uklean/uklean) · [Accès au projet](#accès-au-projet)
+[**Se connecter à GitHub**](https://github.com/login?return_to=%2Fuklean%2Fuklean) · [**Accepter une invitation**](https://github.com/login?return_to=%2Fuklean%2Fuklean%2Finvitations) · [Ouvrir le dépôt privé](https://github.com/uklean/uklean) · [Accès au projet](#accès-au-projet) · [Assistance](https://dmytroshytyi.github.io/uklean-readme/support.html#fr)
 
 ### L’arithmétique du soir
 
@@ -75,7 +75,7 @@ L’inscription automatique est en préparation. Le parcours prévu comprend la 
 
 uklean перетворює український текст на модель, властивості якої перевіряє Lean 4. Компілятор мовою C17 використовує ВЕСУМ для розпізнавання слів та їхніх форм і встановлює зв’язки між людьми, предметами й кількостями.
 
-[**Увійти в GitHub**](https://github.com/login?return_to=%2Fuklean%2Fuklean) · [**Прийняти запрошення**](https://github.com/login?return_to=%2Fuklean%2Fuklean%2Finvitations) · [Відкрити приватний репозиторій](https://github.com/uklean/uklean) · [Як отримати доступ](#доступ-до-проєкту)
+[**Увійти в GitHub**](https://github.com/login?return_to=%2Fuklean%2Fuklean) · [**Прийняти запрошення**](https://github.com/login?return_to=%2Fuklean%2Fuklean%2Finvitations) · [Відкрити приватний репозиторій](https://github.com/uklean/uklean) · [Як отримати доступ](#доступ-до-проєкту) · [Підтримка](https://dmytroshytyi.github.io/uklean-readme/support.html#uk)
 
 ### Арифметика вечора
 
@@ -139,7 +139,7 @@ uklean відтворює лічбу за дев’ятьма рядками в�
 
 uklean turns a Ukrainian statement into a model whose properties Lean 4 can check. The C17 compiler uses the VESUM dictionary to identify words and their forms, then determines the relationships between people, objects and quantities.
 
-[**Sign in to GitHub**](https://github.com/login?return_to=%2Fuklean%2Fuklean) · [**Accept an invitation**](https://github.com/login?return_to=%2Fuklean%2Fuklean%2Finvitations) · [Open the private repository](https://github.com/uklean/uklean) · [How to get access](#project-access)
+[**Sign in to GitHub**](https://github.com/login?return_to=%2Fuklean%2Fuklean) · [**Accept an invitation**](https://github.com/login?return_to=%2Fuklean%2Fuklean%2Finvitations) · [Open the private repository](https://github.com/uklean/uklean) · [How to get access](#project-access) · [Support](https://dmytroshytyi.github.io/uklean-readme/support.html#en)
 
 ### The Arithmetic of Dusk
 
