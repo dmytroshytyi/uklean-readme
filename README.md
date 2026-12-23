@@ -5,7 +5,7 @@
 
 uklean transforme un énoncé ukrainien en un modèle que Lean 4 peut vérifier. Le compilateur C17 s’appuie sur le dictionnaire VESUM pour identifier les mots et leurs formes. Il détermine ensuite les relations entre les personnes, les objets et les quantités.
 
-[**Se connecter à GitHub**](https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean) · [**Accepter une invitation**](https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean%2Finvitations) · [Ouvrir le dépôt privé](https://github.com/dmytroshytyi/uklean) · [Accès au projet](#accès-au-projet)
+[**Se connecter à GitHub**](https://github.com/login?return_to=%2Fuklean%2Fuklean) · [**Accepter une invitation**](https://github.com/login?return_to=%2Fuklean%2Fuklean%2Finvitations) · [Ouvrir le dépôt privé](https://github.com/uklean/uklean) · [Accès au projet](#accès-au-projet)
 
 ### L’arithmétique du soir
 
@@ -32,7 +32,7 @@ Combien de sauts de 15 secondes peut-on faire en une minute ? **Quatre** occupen
 
 Un bloc commençant par `Відношення.` permet aussi de définir ses propres relations. Si A mène à B et B à C, une règle de transitivité explicite permet de déduire que A mène à C. L’atelier peut comparer plusieurs hypothèses et montrer ce qui change lorsqu’on retire un fait.
 
-[Guide de l’atelier interactif pour les comptes autorisés](https://github.com/dmytroshytyi/uklean/blob/main/docs/atelier.md)
+[Guide de l’atelier interactif pour les comptes autorisés](https://github.com/uklean/uklean/blob/main/docs/atelier.md)
 
 ### Les 1 319 exercices
 
@@ -63,11 +63,11 @@ La preuve porte sur le modèle obtenu. Il reste à vérifier que ce modèle expr
 
 ### Accès au projet
 
-1. **Authentification.** [Se connecter à GitHub](https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean) avec le compte qui a reçu l’invitation.
-2. **Autorisation.** [Accepter l’invitation à uklean](https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean%2Finvitations) ou suivre le lien du courriel reçu, puis [vérifier l’accès au dépôt privé](https://github.com/dmytroshytyi/uklean). Si l’accès est déjà accordé, ouvrir directement le dépôt.
-3. **Téléchargement.** Dans le dépôt privé, utiliser `Code` pour Git ou ZIP et [Releases](https://github.com/dmytroshytyi/uklean/releases) pour le binaire Linux x86-64.
+1. **Authentification.** [Se connecter à GitHub](https://github.com/login?return_to=%2Fuklean%2Fuklean) avec le compte qui a reçu l’invitation.
+2. **Autorisation.** [Accepter l’invitation à uklean](https://github.com/login?return_to=%2Fuklean%2Fuklean%2Finvitations) ou suivre le lien du courriel reçu, puis [vérifier l’accès au dépôt privé](https://github.com/uklean/uklean). Si l’accès est déjà accordé, ouvrir directement le dépôt.
+3. **Téléchargement.** Dans le dépôt privé, utiliser `Code` pour Git ou ZIP.
 
-Sans accès préalable, demandez une invitation au propriétaire du dépôt. Le lien d’invitation est réservé au compte invité. GitHub peut afficher une erreur 404 pour les autres comptes. L’inscription automatique est encore fermée. Ne publiez aucune donnée personnelle dans les tickets. Les exemples ci-dessus sont publics. L’atelier interactif, le code source et les versions Linux nécessitent une autorisation.
+L’inscription automatique est en préparation. Le parcours prévu comprend la vérification de l’adresse principale GitHub, la connexion à LinkedIn, la confirmation du numéro de téléphone et la signature de la déclaration d’usage positif. Les liens ci-dessus permettent aux personnes déjà invitées d’accéder à la copie privée en lecture seule. Sans invitation, GitHub peut afficher une erreur 404. Ne publiez aucune donnée personnelle dans les tickets.
 
 ---
 
@@ -75,7 +75,7 @@ Sans accès préalable, demandez une invitation au propriétaire du dépôt. Le 
 
 uklean перетворює український текст на модель, властивості якої перевіряє Lean 4. Компілятор мовою C17 використовує ВЕСУМ для розпізнавання слів та їхніх форм і встановлює зв’язки між людьми, предметами й кількостями.
 
-[**Увійти в GitHub**](https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean) · [**Прийняти запрошення**](https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean%2Finvitations) · [Відкрити приватний репозиторій](https://github.com/dmytroshytyi/uklean) · [Як отримати доступ](#доступ-до-проєкту)
+[**Увійти в GitHub**](https://github.com/login?return_to=%2Fuklean%2Fuklean) · [**Прийняти запрошення**](https://github.com/login?return_to=%2Fuklean%2Fuklean%2Finvitations) · [Відкрити приватний репозиторій](https://github.com/uklean/uklean) · [Як отримати доступ](#доступ-до-проєкту)
 
 ### Арифметика вечора
 
@@ -102,7 +102,7 @@ uklean відтворює лічбу за дев’ятьма рядками в�
 
 У блоці `Відношення.` можна задавати власні правила. Якщо A веде до B, а B веде до C, то за явно вказаним правилом транзитивності A веде до C. Майстерня порівнює припущення та показує, як зміниться відповідь після вилучення окремого факту.
 
-[Посібник інтерактивної майстерні для користувачів із доступом](https://github.com/dmytroshytyi/uklean/blob/main/docs/atelier.md)
+[Посібник інтерактивної майстерні для користувачів із доступом](https://github.com/uklean/uklean/blob/main/docs/atelier.md)
 
 ### Перевірка 1 319 задач
 
@@ -127,11 +127,11 @@ uklean відтворює лічбу за дев’ятьма рядками в�
 
 ### Доступ до проєкту
 
-1. **Автентифікація.** [Увійдіть у GitHub](https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean) під обліковим записом, якому надіслали запрошення.
-2. **Авторизація.** [Прийміть запрошення до uklean](https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean%2Finvitations) або скористайтеся посиланням у листі, а потім [перевірте доступ до приватного репозиторію](https://github.com/dmytroshytyi/uklean). Якщо дозвіл уже є, одразу відкрийте репозиторій.
-3. **Завантаження.** У приватному репозиторії виберіть `Code` для Git або ZIP чи [Releases](https://github.com/dmytroshytyi/uklean/releases) для готової програми Linux x86-64.
+1. **Автентифікація.** [Увійдіть у GitHub](https://github.com/login?return_to=%2Fuklean%2Fuklean) під обліковим записом, якому надіслали запрошення.
+2. **Авторизація.** [Прийміть запрошення до uklean](https://github.com/login?return_to=%2Fuklean%2Fuklean%2Finvitations) або скористайтеся посиланням у листі, а потім [перевірте доступ до приватного репозиторію](https://github.com/uklean/uklean). Якщо дозвіл уже є, одразу відкрийте репозиторій.
+3. **Завантаження.** У приватному репозиторії виберіть `Code` для Git або ZIP.
 
-Якщо доступу ще немає, попросіть власника репозиторію надіслати запрошення. Посилання на запрошення діє лише для запрошеного облікового запису. Для інших GitHub може показати помилку 404. Самостійну реєстрацію ще не відкрито. Не публікуйте особисті дані в обговореннях. Приклади вище доступні всім. Інтерактивна майстерня, вихідний код і версії Linux потребують дозволу.
+Автоматичну реєстрацію ще не відкрито. Для неї передбачено перевірку основної пошти GitHub, вхід у LinkedIn, підтвердження номера телефону та підпис декларації про використання проєкту виключно в позитивних цілях. Посилання вище призначені для запрошених користувачів і ведуть до приватної копії для читання. Без запрошення GitHub може показати помилку 404. Не публікуйте особисті дані в обговореннях.
 
 ---
 
@@ -139,7 +139,7 @@ uklean відтворює лічбу за дев’ятьма рядками в�
 
 uklean turns a Ukrainian statement into a model whose properties Lean 4 can check. The C17 compiler uses the VESUM dictionary to identify words and their forms, then determines the relationships between people, objects and quantities.
 
-[**Sign in to GitHub**](https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean) · [**Accept an invitation**](https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean%2Finvitations) · [Open the private repository](https://github.com/dmytroshytyi/uklean) · [How to get access](#project-access)
+[**Sign in to GitHub**](https://github.com/login?return_to=%2Fuklean%2Fuklean) · [**Accept an invitation**](https://github.com/login?return_to=%2Fuklean%2Fuklean%2Finvitations) · [Open the private repository](https://github.com/uklean/uklean) · [How to get access](#project-access)
 
 ### The Arithmetic of Dusk
 
@@ -166,7 +166,7 @@ How many 15-second jumps fit into a minute? **Four** take exactly 60 seconds. Fi
 
 A block starting with `Відношення.` lets you define relations. If A leads to B and B leads to C, an explicit transitivity rule lets the engine infer that A leads to C. The workshop can compare assumptions and show how removing a fact changes the answer.
 
-[Open the interactive workshop guide with an authorised account](https://github.com/dmytroshytyi/uklean/blob/main/docs/atelier.md)
+[Open the interactive workshop guide with an authorised account](https://github.com/uklean/uklean/blob/main/docs/atelier.md)
 
 ### The 1,319 exercises
 
@@ -191,11 +191,11 @@ The proof applies to the model. A separate check is needed to ensure that the mo
 
 ### Project access
 
-1. **Authentication.** [Sign in to GitHub](https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean) with the account that received the invitation.
-2. **Authorisation.** [Accept your invitation to uklean](https://github.com/login?return_to=%2Fdmytroshytyi%2Fuklean%2Finvitations) or follow the link in your invitation email, then [check access to the private repository](https://github.com/dmytroshytyi/uklean). If you already have permission, open the repository directly.
-3. **Downloads.** In the private repository, use `Code` for Git or ZIP and [Releases](https://github.com/dmytroshytyi/uklean/releases) for the Linux x86-64 binary.
+1. **Authentication.** [Sign in to GitHub](https://github.com/login?return_to=%2Fuklean%2Fuklean) with the account that received the invitation.
+2. **Authorisation.** [Accept your invitation to uklean](https://github.com/login?return_to=%2Fuklean%2Fuklean%2Finvitations) or follow the link in your invitation email, then [check access to the private repository](https://github.com/uklean/uklean). If you already have permission, open the repository directly.
+3. **Downloads.** In the private repository, use `Code` for Git or ZIP.
 
-If you do not have access, ask the repository owner for an invitation. The invitation link works only for the invited account. Other accounts may see a GitHub 404 page. Self-registration is not yet available. Keep personal information out of public issues. These examples are public. The interactive workshop, source code and Linux binaries require permission.
+Self-registration is not yet available. The planned steps are GitHub primary email verification, LinkedIn sign-in, phone verification and a signed declaration of positive use. The links above take invited users to the private read-only copy. GitHub may show a 404 page if you have no invitation. Keep personal information out of public issues.
 
 ---
 
