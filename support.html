@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="author" content="Dmytro Shytyi">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>uklean · Assistance · Підтримка · Support</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:51rem;padding:0 clamp(1.1rem,5vw,3rem) 2rem;color:#171717;background:#fff;font:1rem/1.53 system-ui,sans-serif;overflow-wrap:anywhere}
+header,footer,.actions,nav{display:flex;align-items:center;justify-content:space-between;gap:.45rem 1rem;flex-wrap:wrap}
+header{border-bottom:1px solid;padding:1.15rem 0}footer{margin-top:3rem;padding:1rem 0;border-top:1px solid}
+header>a{font-weight:780;font-size:1.45rem;letter-spacing:-.05em;text-decoration:none}
+a{color:inherit;text-underline-offset:.24em}a:focus-visible,summary:focus-visible{outline:2px solid;outline-offset:3px}
+nav a,footer{font-size:.92rem}nav a{padding:.35rem 0}
+h1{font-size:clamp(2rem,7vw,3.8rem);line-height:1.05;letter-spacing:-.05em;margin:clamp(2rem,6vw,4rem) 0 .9rem}
+h1+p{font-size:1.13rem;max-width:59ch}p{margin:.65rem 0}
+aside{border-left:3px solid;margin:1.7rem 0 2rem;padding-left:1rem;max-width:66ch}
+aside p{font-size:.96rem;margin:.25rem 0}details{border-top:1px solid}details:last-of-type{border-bottom:1px solid}
+summary{cursor:pointer;list-style:none;padding:1.15rem 2rem 1.15rem 0;position:relative;font-size:1.15rem;font-weight:650;line-height:1.35}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";position:absolute;right:.3rem;top:50%;transform:translateY(-50%);font:1.6rem/1 system-ui}
+details[open] summary::after{content:"−"}small{display:block;font-size:.81rem;font-weight:470;margin-bottom:.3rem}
+details p{max-width:62ch;margin:0 0 1.15rem}.actions{padding-bottom:1.4rem;gap:1rem}
+.actions a:last-child{display:inline-block;background:#171717;color:#fff;text-decoration:none;font-weight:560;padding:.7rem 1rem;border:1px solid #171717}
+.actions a:last-child:hover{background:white;color:#171717}
+section>div{margin-top:1.6rem}section{scroll-margin-top:6rem}
+@supports selector(body:has(:target)){
+main:not(:has(section:target)) section:not(#fr), main:has(section:target) section:not(:target){display:none}
+body:not(:has(section:target)) [href="#fr"],body:has(#fr:target) [href="#fr"],body:has(#uk:target) [href="#uk"],body:has(#en:target) [href="#en"]{font-weight:740;text-decoration:none}}
+@media(max-width:36rem){header, .actions{align-items:flex-start;flex-direction:column}.actions a:last-child{text-align:center;width:100%}nav{width:100%;gap:.3rem}}
+</style>
+</head>
+<body>
+<header><a href="./">uklean</a><nav><a lang="fr" href="#fr">Français</a> <a lang="uk" href="#uk">Українська</a> <a lang="en" href="#en">English</a></nav></header>
+<main>
+<section id="fr" lang="fr">
+<h1>Assistance uklean</h1>
+<p>Identifiez le problème, puis ouvrez une demande publique sur GitHub si vous avez encore besoin d’aide.</p>
+<aside><strong>Les demandes et votre identifiant GitHub sont publics.</strong><p>Ne joignez ni coordonnées, ni code de connexion, ni lien d’invitation, ni capture d’écran, ni fichier privé. Ce canal ne traite pas les demandes confidentielles ou relatives à vos données personnelles.</p></aside>
+<details open>
+<summary><small>Accès au dépôt</small>GitHub affiche une erreur 404</summary>
+<p>Vérifiez que vous utilisez le compte qui a reçu l’invitation. Acceptez-la avant d’ouvrir le dépôt. L’inscription automatique est encore fermée.</p>
+<div class="actions"><a href="https://github.com/login?return_to=%2Fuklean%2Fuklean%2Finvitations">Consulter mes invitations</a>
+<a href="https://github.com/dmytroshytyi/uklean-readme/issues/new?title=%5Buklean%5D%20GitHub%20affiche%20une%20erreur%20404&amp;body=%C3%89tapes%20pour%20reproduire%20le%20probl%C3%A8me%20avec%20un%20exemple%20public%0A%0AR%C3%A9sultat%20attendu%0A%0AR%C3%A9sultat%20observ%C3%A9%0A%0AMerci%20de%20retirer%20toute%20information%20personnelle%20ou%20confidentielle%20avant%20de%20publier.">Préparer une demande publique</a></div>
+</details>
+<details>
+<summary><small>Téléchargement</small>Le téléchargement ou le clonage échoue</summary>
+<p>Ouvrez le dépôt uklean/uklean après avoir accepté l’invitation. Vérifiez que le compte utilisé par Git est le même que dans le navigateur.</p>
+<div class="actions"><a href="https://github.com/uklean/uklean">uklean/uklean</a>
+<a href="https://github.com/dmytroshytyi/uklean-readme/issues/new?title=%5Buklean%5D%20Le%20t%C3%A9l%C3%A9chargement%20ou%20le%20clonage%20%C3%A9choue&amp;body=%C3%89tapes%20pour%20reproduire%20le%20probl%C3%A8me%20avec%20un%20exemple%20public%0A%0AR%C3%A9sultat%20attendu%0A%0AR%C3%A9sultat%20observ%C3%A9%0A%0AMerci%20de%20retirer%20toute%20information%20personnelle%20ou%20confidentielle%20avant%20de%20publier.">Préparer une demande publique</a></div>
+</details>
+<details>
+<summary><small>Démonstrations</small>Un exemple ne fonctionne pas</summary>
+<p>Vérifiez la version publique de l’exemple. L’atelier interactif est réservé aux comptes autorisés. Indiquez le titre de la démonstration concernée.</p>
+<div class="actions"><a href="./#français">Consulter les exemples</a>
+<a href="https://github.com/dmytroshytyi/uklean-readme/issues/new?title=%5Buklean%5D%20Un%20exemple%20ne%20fonctionne%20pas&amp;body=%C3%89tapes%20pour%20reproduire%20le%20probl%C3%A8me%20avec%20un%20exemple%20public%0A%0AR%C3%A9sultat%20attendu%0A%0AR%C3%A9sultat%20observ%C3%A9%0A%0AMerci%20de%20retirer%20toute%20information%20personnelle%20ou%20confidentielle%20avant%20de%20publier.">Préparer une demande publique</a></div>
+</details>
+<div><p>Une demande d’assistance ne donne aucun droit sur le dépôt.</p><a href="https://github.com/dmytroshytyi/uklean-readme/issues">Voir les demandes publiques</a> · <a href="./#français">Présentation du projet</a></div>
+</section>
+<section id="uk" lang="uk">
+<h1>Підтримка uklean</h1>
+<p>Виберіть проблему. Якщо порада не допоможе, підготуйте публічне звернення на GitHub.</p>
+<aside><strong>Ваше звернення та ім’я користувача GitHub бачитимуть усі.</strong><p>Не додавайте контактні дані, коди входу, посилання на запрошення, знімки екрана чи приватні файли. Цим каналом не можна надсилати конфіденційні звернення або запити щодо персональних даних.</p></aside>
+<details open>
+<summary><small>Доступ до репозиторію</small>GitHub показує помилку 404</summary>
+<p>Увійдіть у той обліковий запис GitHub, на який надійшло запрошення. Прийміть його й відкрийте репозиторій. Автоматична реєстрація поки закрита.</p>
+<div class="actions"><a href="https://github.com/login?return_to=%2Fuklean%2Fuklean%2Finvitations">Перевірити запрошення</a>
+<a href="https://github.com/dmytroshytyi/uklean-readme/issues/new?title=%5Buklean%5D%20GitHub%20%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D1%83%D1%94%20%D0%BF%D0%BE%D0%BC%D0%B8%D0%BB%D0%BA%D1%83%20404&amp;body=%D0%AF%D0%BA%20%D0%B2%D1%96%D0%B4%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D1%87%D0%BD%D0%BE%D0%BC%D1%83%20%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D1%96%0A%0A%D0%9E%D1%87%D1%96%D0%BA%D1%83%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9%20%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%0A%0A%D0%A4%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%BD%D0%B8%D0%B9%20%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%0A%0A%D0%9F%D0%B5%D1%80%D0%B5%D0%B4%20%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0%D1%86%D1%96%D1%94%D1%8E%20%D0%B2%D0%B8%D0%BB%D1%83%D1%87%D1%96%D1%82%D1%8C%20%D1%83%D1%81%D1%96%20%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D1%81%D1%82%D1%96%20%D1%82%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%84%D1%96%D0%B4%D0%B5%D0%BD%D1%86%D1%96%D0%B9%D0%BD%D1%96%20%D0%B4%D0%B0%D0%BD%D1%96.">Підготувати публічне звернення</a></div>
+</details>
+<details>
+<summary><small>Завантаження</small>Не вдається завантажити або клонувати проєкт</summary>
+<p>Прийміть запрошення й відкрийте uklean/uklean. Перевірте, чи використовує Git той самий обліковий запис, що й браузер.</p>
+<div class="actions"><a href="https://github.com/uklean/uklean">uklean/uklean</a>
+<a href="https://github.com/dmytroshytyi/uklean-readme/issues/new?title=%5Buklean%5D%20%D0%9D%D0%B5%20%D0%B2%D0%B4%D0%B0%D1%94%D1%82%D1%8C%D1%81%D1%8F%20%D0%B7%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B8%D1%82%D0%B8%20%D0%B0%D0%B1%D0%BE%20%D0%BA%D0%BB%D0%BE%D0%BD%D1%83%D0%B2%D0%B0%D1%82%D0%B8%20%D0%BF%D1%80%D0%BE%D1%94%D0%BA%D1%82&amp;body=%D0%AF%D0%BA%20%D0%B2%D1%96%D0%B4%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D1%87%D0%BD%D0%BE%D0%BC%D1%83%20%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D1%96%0A%0A%D0%9E%D1%87%D1%96%D0%BA%D1%83%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9%20%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%0A%0A%D0%A4%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%BD%D0%B8%D0%B9%20%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%0A%0A%D0%9F%D0%B5%D1%80%D0%B5%D0%B4%20%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0%D1%86%D1%96%D1%94%D1%8E%20%D0%B2%D0%B8%D0%BB%D1%83%D1%87%D1%96%D1%82%D1%8C%20%D1%83%D1%81%D1%96%20%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D1%81%D1%82%D1%96%20%D1%82%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%84%D1%96%D0%B4%D0%B5%D0%BD%D1%86%D1%96%D0%B9%D0%BD%D1%96%20%D0%B4%D0%B0%D0%BD%D1%96.">Підготувати публічне звернення</a></div>
+</details>
+<details>
+<summary><small>Демонстрації</small>Приклад не працює</summary>
+<p>Перевірте публічний приклад. Інтерактивна «Майстерня» доступна лише після авторизації. У зверненні вкажіть назву демонстрації.</p>
+<div class="actions"><a href="./#українська">Переглянути приклади</a>
+<a href="https://github.com/dmytroshytyi/uklean-readme/issues/new?title=%5Buklean%5D%20%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%20%D0%BD%D0%B5%20%D0%BF%D1%80%D0%B0%D1%86%D1%8E%D1%94&amp;body=%D0%AF%D0%BA%20%D0%B2%D1%96%D0%B4%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%83%20%D0%BD%D0%B0%20%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D1%87%D0%BD%D0%BE%D0%BC%D1%83%20%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D1%96%0A%0A%D0%9E%D1%87%D1%96%D0%BA%D1%83%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9%20%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%0A%0A%D0%A4%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%BD%D0%B8%D0%B9%20%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%0A%0A%D0%9F%D0%B5%D1%80%D0%B5%D0%B4%20%D0%BF%D1%83%D0%B1%D0%BB%D1%96%D0%BA%D0%B0%D1%86%D1%96%D1%94%D1%8E%20%D0%B2%D0%B8%D0%BB%D1%83%D1%87%D1%96%D1%82%D1%8C%20%D1%83%D1%81%D1%96%20%D0%BE%D1%81%D0%BE%D0%B1%D0%B8%D1%81%D1%82%D1%96%20%D1%82%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%84%D1%96%D0%B4%D0%B5%D0%BD%D1%86%D1%96%D0%B9%D0%BD%D1%96%20%D0%B4%D0%B0%D0%BD%D1%96.">Підготувати публічне звернення</a></div>
+</details>
+<div><p>Звернення до підтримки не надає доступу до репозиторію.</p><a href="https://github.com/dmytroshytyi/uklean-readme/issues">Переглянути публічні звернення</a> · <a href="./#українська">Про проєкт</a></div>
+</section>
+<section id="en" lang="en">
+<h1>uklean support</h1>
+<p>Choose a problem. If the suggested steps do not help, you can draft a public request on GitHub.</p>
+<aside><strong>Everyone can see your request and GitHub username.</strong><p>Keep contact details, sign-in codes, invitation links, screenshots and private files out of the report. Do not use this channel for confidential matters or personal data requests.</p></aside>
+<details open>
+<summary><small>Repository access</small>GitHub shows a 404 error</summary>
+<p>Sign in to the GitHub account that received the invitation. Accept it before opening the repository. Self-registration is still closed.</p>
+<div class="actions"><a href="https://github.com/login?return_to=%2Fuklean%2Fuklean%2Finvitations">Check invitations</a>
+<a href="https://github.com/dmytroshytyi/uklean-readme/issues/new?title=%5Buklean%5D%20GitHub%20shows%20a%20404%20error&amp;body=How%20to%20reproduce%20the%20problem%20using%20a%20public%20example%0A%0AExpected%20result%0A%0AActual%20result%0A%0ARemove%20all%20personal%20or%20confidential%20information%20before%20publishing.">Draft a public issue</a></div>
+</details>
+<details>
+<summary><small>Downloads</small>Downloading or cloning fails</summary>
+<p>After accepting the invitation, open uklean/uklean. Check that Git uses the same account as your browser.</p>
+<div class="actions"><a href="https://github.com/uklean/uklean">uklean/uklean</a>
+<a href="https://github.com/dmytroshytyi/uklean-readme/issues/new?title=%5Buklean%5D%20Downloading%20or%20cloning%20fails&amp;body=How%20to%20reproduce%20the%20problem%20using%20a%20public%20example%0A%0AExpected%20result%0A%0AActual%20result%0A%0ARemove%20all%20personal%20or%20confidential%20information%20before%20publishing.">Draft a public issue</a></div>
+</details>
+<details>
+<summary><small>Demos</small>An example does not work</summary>
+<p>Check the public example. The interactive workshop requires repository access. Include the demo title in your report.</p>
+<div class="actions"><a href="./#english">View examples</a>
+<a href="https://github.com/dmytroshytyi/uklean-readme/issues/new?title=%5Buklean%5D%20An%20example%20does%20not%20work&amp;body=How%20to%20reproduce%20the%20problem%20using%20a%20public%20example%0A%0AExpected%20result%0A%0AActual%20result%0A%0ARemove%20all%20personal%20or%20confidential%20information%20before%20publishing.">Draft a public issue</a></div>
+</details>
+<div><p>Opening an issue does not grant repository access.</p><a href="https://github.com/dmytroshytyi/uklean-readme/issues">View public issues</a> · <a href="./#english">About the project</a></div>
+</section>
+</main>
+<footer><span>uklean · Dmytro Shytyi</span><a href="https://github.com/dmytroshytyi/uklean-readme">GitHub</a></footer>
+</body>
+</html>
